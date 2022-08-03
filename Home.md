@@ -10,7 +10,7 @@
 | `count` | `[*\|prefix]`  | count all keys, or those with the specified prefix |
 | `del` `delete` `rm` `remove`| `[key]` | delete a single kv pair |
 | `delall` | | remove all key-value pairs (DANGEROUS) | 
-| `delp` `deletep` `rmp` | `[opts]` | delete key-value pairs with specific prefix
+| `delp` `deletep` `rmp` | `opts` | delete key-value pairs with specific prefix
 | `echo` | `$[varname]` | print environment variable |
 | `env` | `$[varname]` | print all environment variables |
 | `exit` | | exit program |
