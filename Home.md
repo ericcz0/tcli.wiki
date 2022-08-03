@@ -1,7 +1,7 @@
 ## Commands
 
 
-| command | options | description |
+| command | arguments | description |
 | --- | --- | --- |
 | `.stores`  |  | list tikv stores in cluster |
 | `backup` | `[prefix]` `[outfile]` `opts` | back up tikv data to a specified file | 
