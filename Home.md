@@ -7,7 +7,7 @@
 | `backup` | `[prefix]` `[outfile]` `opts` | back up tikv data to a specified file | 
 | `bench` | `[type]` | benchmark client performance with test of type `y/c/s/b` |
 |`clear`| | clear output |
-| `count` | `[*|prefix]`  | count all keys, or those with the specified prefix |
+| `count` | `[*\|prefix]`  | count all keys, or those with the specified prefix |
 | `del` `delete` `rm` `remove`| `[key]` | delete a single kv pair |
 | `delall` | | remove all key-value pairs (DANGEROUS) | 
 | `delp` `deletep` `rmp` | `[opts]` | delete key-value pairs with specific prefix
@@ -20,7 +20,7 @@
 | `hexdump` | `[string]` | print hex dump of string |
 | `loadcsv` | `[filename]` `[key prefix]` `opts` | loads CSV file; if key prefix is set, automatically adds prefix to original key. opts:batch-size specifies max number of entries per transaction |
 | `put ` | `[key]` `[value]` | puts a key-value pair | 
-| `scan` | `[start key]` `opts` | scan key-value pairs. <br/>opts:<br/>  limit: integer, default:100<br/> key-only: true(1)|false(0)<br/>strict-prefix: true(1)|false(0)<br/>count-only: true(1)|false(0) |
+| `scan` | `[start key]` `opts` | scan key-value pairs. <br/>opts:<br/>  limit: integer, default:100<br/>  key-only: true(1)|false(0)<br/>strict-prefix: true(1)|false(0)<br/>count-only: true(1)|false(0) |
 
 
 
