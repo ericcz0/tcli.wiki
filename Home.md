@@ -1,7 +1,7 @@
 ## Launch flags
 | flag | default |description | 
 | --- | --- | --- |
-| `mode` | `txn` | Sets TiKV API mode; choose between Raw and Transactional API with `raw` and `txn` |
+| `mode` | `txn` | TiKV API mode; choose between Raw and Transactional API with `raw` and `txn` |
 | `pd` | `127.0.0.1:2379` | TiKV placement driver node address |
 | `log-file` | `/dev/null` | TiKV client log file |
 | `log-level` | `info` | TiKV client log level |
